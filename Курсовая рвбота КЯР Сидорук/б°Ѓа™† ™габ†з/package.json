@@ -1,0 +1,10 @@
+{
+  "name": "lamp-light",
+  "private": true,
+  "scripts": {
+    "build:css": "lessc style.less style.css"
+  },
+  "devDependencies": {
+    "less": "^4.2.2"
+  }
+}

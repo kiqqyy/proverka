@@ -1,0 +1,50 @@
+.history {
+    padding: 100px 0;
+    background: @color-white;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 80px;
+    }
+
+    &__content {
+        width: 620px;
+        max-width: 100%;
+    }
+
+    &__title {
+        margin-bottom: 55px;
+        font-size: 48px;
+        font-weight: 700;
+        color: @color-text-soft;
+        line-height: 1.2;
+        font-family: @font-title;
+    }
+
+    &__text {
+        margin-bottom: 55px;
+        font-size: 20px;
+        font-weight: 500;
+        color: @color-text-soft;
+        line-height: 1.85;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+
+    &__image {
+        width: 622px;
+        max-width: 100%;
+        height: 492px;
+        flex-shrink: 1;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

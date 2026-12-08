@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог товаров</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo-white.svg" type="image/svg">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <div class="logo__icon"><img src="images/logo.svg" alt="Lamp Light"></div>
+                <div class="logo__text">
+                    <span>LAMP</span>
+                    <span>LIGHT</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav__link">Главная</a>
+                <a href="catalog.html" class="nav__link nav__link--active">Каталог</a>
+                <a href="about.html" class="nav__link">О компании</a>
+                <a href="404.html" class="nav__link">Акции</a>
+                <a href="404.html" class="nav__link">Контакты</a>
+            </nav>
+            <div class="header__icons">
+                <a href="#" class="header__icon"><img src="images/Search.svg" alt="Поиск"></a>
+                <a href="#" class="header__icon"><img src="images/cart.svg" alt="Корзина"></a>
+                <a href="404.html" class="header__icon"><img src="images/user.svg" alt="Профиль"></a>
+            </div>
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="catalog">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html" class="breadcrumbs__link">Главная</a>
+                <span class="breadcrumbs__sep">/</span>
+                <span class="breadcrumbs__current">Каталог</span>
+            </div>
+
+            <h1 class="catalog__title">Каталог ламп</h1>
+
+            <button class="catalog__filters-toggle" type="button">ФИЛЬТРЫ</button>
+
+            <div class="catalog__layout">
+                <aside class="sidebar">
+                    <nav class="sidebar__nav">
+                        <a href="#" class="sidebar__link">Настольные лампы</a>
+                        <a href="#" class="sidebar__link">Подвесные светильники</a>
+                        <a href="#" class="sidebar__link">Торшеры</a>
+                        <a href="#" class="sidebar__link">Бра</a>
+                        <a href="#" class="sidebar__link">Светодиодные лампы</a>
+                        <a href="#" class="sidebar__link">Уличное освещение</a>
+                    </nav>
+
+                    <div class="filter">
+                        <h2 class="filter__title">Фильтры</h2>
+                    </div>
+
+                    <div class="filter price">
+                        <h3 class="filter__subtitle">Цена</h3>
+                        <div class="price__inputs">
+                            <label class="price__label">
+                                <span>от</span>
+                                <input class="price__input" type="text">
+                            </label>
+                            <label class="price__label">
+                                <span>до</span>
+                                <input class="price__input" type="text">
+                            </label>
+                        </div>
+                        <div class="price__line">
+                            <span class="price__point"></span>
+                            <div class="price__track"></div>
+                            <span class="price__point"></span>
+                        </div>
+                    </div>
+
+                    <div class="filter">
+                        <h3 class="filter__subtitle">Производитель</h3>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>Maytoni</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>Eglo</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>Nowodroski</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>Lightstar</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>Favourite</span></label>
+                        <a href="#" class="filter__more">Показать все</a>
+                    </div>
+
+                    <div class="filter">
+                        <h3 class="filter__subtitle">Цвет</h3>
+                        <div class="filter__colors">
+                            <button class="color-swatch color-swatch--black" type="button"></button>
+                            <button class="color-swatch color-swatch--white" type="button"></button>
+                            <button class="color-swatch color-swatch--gray" type="button"></button>
+                            <button class="color-swatch color-swatch--brown" type="button"></button>
+                            <button class="color-swatch color-swatch--beige" type="button"></button>
+                            <button class="color-swatch color-swatch--red" type="button"></button>
+                            <button class="color-swatch color-swatch--yellow" type="button"></button>
+                            <button class="color-swatch color-swatch--green" type="button"></button>
+                            <button class="color-swatch color-swatch--blue" type="button"></button>
+                            <button class="color-swatch color-swatch--purple" type="button"></button>
+                        </div>
+                    </div>
+
+                    <div class="filter">
+                        <h3 class="filter__subtitle">Тип цоколя</h3>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>E27</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>E14</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>LED</span></label>
+                        <label class="checkbox"><input class="checkbox__input" type="checkbox"><span>G9</span></label>
+                    </div>
+
+                    <button class="button button--apply" type="button">ПРИМЕНИТЬ</button>
+                </aside>
+
+                <div class="catalog__products">
+                    <div class="catalog__top">
+                        <button class="sort" type="button">
+                            Сортировка: по популярности
+                            <img class="sort__icon" src="images/arrow-down.png" alt="">
+                        </button>
+                        <div class="view">
+                            <button class="view__button view__button--active" type="button">
+                                <img src="images/grid.png" alt="Сетка">
+                            </button>
+                            <button class="view__button" type="button">
+                                <img src="images/list.png" alt="Список">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="catalog__grid">
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-1.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Nordout Ray</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">99 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-2.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Lumion Flex</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">79 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-3.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Eversky Ring</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">69 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-4.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Graviton Pro</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">99 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-5.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Aqara Mist</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">149 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-6.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Zenon Edge</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">149 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-7.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Vekta Slim</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">169 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-8.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Orbi Core</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">199 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="product-card">
+                            <a href="card.html"><img class="product-card__image" src="images/lamp-9.png" alt="Настольная лампа Nordout Ray"></a>
+                            <div class="product-card__info">
+                                <a href="card.html" class="product-card__name">Настольная лампа<br>Terra Bio</a>
+                                <div class="product-card__bottom">
+                                    <span class="product-card__price">139 Br</span>
+                                    <div class="product-card__actions">
+                                        <button class="product-card__action" type="button"><img src="images/heart.svg" alt="В избранное"></button>
+                                        <button class="product-card__action" type="button"><img src="images/cart.svg" alt="В корзину"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <button class="button button--load" type="button">ЗАГРУЗИТЬ ЕЩЁ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__column">
+                <div class="contact">
+                <img src="images/logo-white.svg" alt="" class="contact__icon">
+                <nav class="footer-nav">
+                    <h3 class="footer__title--menu">Lamp Light</h3>
+                    <a class="footer-nav__link" href="index.html">Главная</a>
+                    <a class="footer-nav__link" href="catalog.html">Каталог</a>
+                    <a class="footer-nav__link" href="about.html">О компании</a>
+                    <a class="footer-nav__link" href="404.html">Акции</a>
+                    <a class="footer-nav__link" href="404.html">Контакты</a>
+                </nav>
+                </div>
+            </div>
+            <div class="footer__column">
+                <div class="contact">
+                    <img src="images/phone.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Горячая линия</h3>
+                        <a class="footer__link" href="tel:+375296572399">+375(29)657-23-99</a>
+                    </div>
+                </div>
+                <div class="contact">
+                    <img src="images/mail.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Email</h3>
+                        <a class="footer__link" href="mailto:tplight@gmail.com">tplight@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__column">
+                <div class="contact">
+                    <img src="images/clock.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Время работы</h3>
+                        <p class="footer__text">Пн-пт: 09:00-19:00</p>
+                        <p class="footer__text">Сб: 10:00-17:00</p>
+                        <p class="footer__text">Вс: выходной</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__title">Мы в соцсетях</h3>
+                <div class="social">
+                    <a href="#"><img class="social__icon" src="images/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img class="social__icon" src="images/tiktok.svg" alt="TikTok"></a>
+                    <a href="#"><img class="social__icon" src="images/telegram.svg" alt="Telegram"></a>
+                    <a href="#"><img class="social__icon" src="images/twitter.svg" alt="Twitter"></a>
+                    <a href="#"><img class="social__icon" src="images/vk.svg" alt="VK"></a>
+                </div>
+                <h3 class="footer__title footer__title--partners">Наши партнеры</h3>
+                <div class="partners">
+                    <a href="#"><img class="partners__logo" src="images/applepay.svg" alt="Apple Pay"></a>
+                    <a href="#"><img class="partners__logo" src="images/visa.svg" alt="Visa"></a>
+                    <a href="#"><img class="partners__logo" src="images/mir.svg" alt="Мир"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

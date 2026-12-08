@@ -1,0 +1,97 @@
+.footer {
+    background: @color-footer;
+    padding: 80px 0;
+
+    &__content {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        justify-content: space-between;
+        gap: 40px;
+        align-items: flex-start;
+    }
+
+    &__column {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__title {
+        font-size: 20px;
+        font-weight: 700;
+        color: @color-white;
+        margin-bottom: 12px;
+    }
+
+    &__title--partners {
+        margin-top: 40px;
+    }
+
+    &__text,
+    &__link {
+        font-size: 18px;
+        font-weight: 400;
+        color: @color-white;
+        text-decoration: none;
+        line-height: 1.6;
+    }
+
+    &__link:hover {
+        opacity: 0.8;
+    }
+}
+
+.contact {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 40px;
+
+    &__icon {
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+        object-fit: contain;
+    }
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    &__link {
+        font-size: 18px;
+        color: @color-white;
+        text-decoration: none;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}
+
+.social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 6px;
+
+    &__icon {
+        width: 35px;
+        height: 35px;
+        display: block;
+        object-fit: contain;
+    }
+}
+
+.partners {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+
+    &__logo {
+        display: block;
+        height: auto;
+    }
+}

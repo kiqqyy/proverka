@@ -1,0 +1,95 @@
+.categories {
+    padding: 0 0 50px;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+    }
+}
+
+.category-card {
+    display: block;
+    width: 100%;
+    color: @color-text;
+    text-decoration: none;
+    background: @color-beige;
+    overflow: hidden;
+
+    &__image-wrapper {
+        position: relative;
+        overflow: hidden; 
+        display: block;
+        width: 100%;
+    }
+
+    &__image {
+        display: block;
+        width: 100%;
+        height: 303px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    &__image-wrapper::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    &__image-wrapper::after {
+        content: attr(data-hover);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0.9);
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 400;
+        text-align: center;
+        line-height: 1.6;
+        padding: 20px;
+        width: 85%;
+        opacity: 0;
+        transition: all 0.4s ease;
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    &:hover {
+        opacity: 1;
+    }
+    &:hover &__image-wrapper::before {
+        opacity: 1;
+    }
+
+    &:hover &__image-wrapper::after {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+    }
+    &:hover &__image {
+        transform: scale(1.1);
+    }
+    &__title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 78px;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.2;
+        text-align: center;
+        color: @color-text;
+        transition: none; 
+        position: relative;
+        z-index: 0;
+    }
+}

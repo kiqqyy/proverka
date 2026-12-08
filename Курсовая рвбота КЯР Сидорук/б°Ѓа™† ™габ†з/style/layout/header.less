@@ -1,0 +1,31 @@
+.header {
+    width: 100%;
+    background: @color-white;
+    position: relative;
+    z-index: 10;
+
+    &__inner {
+        .flex-between();
+        padding-top: 36px;
+        padding-bottom: 36px;
+        gap: 24px;
+    }
+
+    &__icons {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        flex-shrink: 0;
+    }
+
+    &__icon {
+        width: 35px;
+        height: 35px;
+        .flex-center();
+
+        img {
+            height: 35px;
+            width: auto;
+        }
+    }
+}

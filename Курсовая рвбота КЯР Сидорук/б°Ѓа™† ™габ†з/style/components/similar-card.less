@@ -1,0 +1,78 @@
+.similar-card {
+    border: 1px solid #d8d8d8;
+    background: @color-white;
+    display: flex;
+    flex-direction: column;
+
+    &__image {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    &__content {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    &__title {
+        display: block;
+        margin-bottom: 22px;
+        color: #111;
+        font-size: 20px;
+        font-weight: 700;
+        text-decoration: none;
+        line-height: 1.3;
+
+        &:hover {
+            color: @color-accent;
+        }
+    }
+
+    &__link {
+        display: inline-block;
+        color: #111;
+        font-size: 18px;
+        line-height: 1.3;
+        margin-bottom: auto;
+
+        &:hover {
+            color: @color-accent;
+        }
+    }
+
+    &__bottom {
+        .flex-between();
+        margin-top: 30px;
+    }
+
+    &__price {
+        font-size: 24px;
+        font-weight: 700;
+    }
+
+    &__cart {
+        width: 60px;
+        height: 60px;
+        border: 1px solid @color-black;
+        background: @color-white;
+        cursor: pointer;
+        .flex-center();
+        transition: 0.3s;
+
+        img {
+            width: 32px;
+            height: 32px;
+        }
+
+        &:hover {
+            background: @color-black;
+
+            img {
+                filter: brightness(0) invert(1);
+            }
+        }
+    }
+}

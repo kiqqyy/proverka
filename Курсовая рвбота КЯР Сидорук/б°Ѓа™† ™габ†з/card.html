@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo-white.svg" type="image/svg">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="logo">
+                <div class="logo__icon"><img src="images/logo.svg" alt="Lamp Light"></div>
+                <div class="logo__text">
+                    <span>LAMP</span>
+                    <span>LIGHT</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="index.html" class="nav__link">Главная</a>
+                <a href="catalog.html" class="nav__link">Каталог</a>
+                <a href="about.html" class="nav__link">О компании</a>
+                <a href="404.html" class="nav__link">Акции</a>
+                <a href="404.html" class="nav__link">Контакты</a>
+            </nav>
+            <div class="header__icons">
+                <a href="#" class="header__icon"><img src="images/Search.svg" alt="Поиск"></a>
+                <a href="#" class="header__icon"><img src="images/cart.svg" alt="Корзина"></a>
+                <a href="404.html" class="header__icon"><img src="images/user.svg" alt="Профиль"></a>
+            </div>
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <section class="product-page">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html" class="breadcrumbs__link">Главная</a>
+                <span class="breadcrumbs__sep">/</span>
+                <a href="catalog.html" class="breadcrumbs__link">Каталог</a>
+                <span class="breadcrumbs__sep">/</span>
+                <a href="catalog.html" class="breadcrumbs__link">Настольные лампы</a>
+                <span class="breadcrumbs__sep">/</span>
+                <p class="breadcrumbs__current">Настольная лампа Nord Light</p>
+            </div>
+
+            <div class="product">
+    <div class="gallery">
+        <div class="gallery__thumbs">
+            <img class="gallery__thumb" src="images/lamp-main.png" alt="Миниатюра 1" data-main="images/lamp-main.png">
+            <img class="gallery__thumb" src="images/lamp1_1.png" alt="Миниатюра 2" data-main="images/lamp1_1.png">
+            <img class="gallery__thumb" src="images/lamp1-2.png" alt="Миниатюра 3" data-main="images/lamp1-2.png">
+            <img class="gallery__thumb" src="images/lamp1-3.png" alt="Миниатюра 4" data-main="images/lamp1-3.png">
+            <img class="gallery__thumb" src="images/lamp1-4.png" alt="Миниатюра 5" data-main="images/lamp1-4.png">
+        </div>
+        <div class="gallery__main">
+            <img id="mainImage" src="images/lamp-main.png" alt="Настольная лампа Nord Light">
+        </div>
+    </div>
+
+                <div class="product__info">
+                    <h1 class="product__title">Настольная лампа Nord Light</h1>
+                    <p class="product__hit">Хит продаж!</p>
+                    <div class="product__price">149 Br</div>
+                    <p class="product__text">
+                        Современная настольная лампа в неостиле.
+                        Подойдет для спальни, гостиной или офиса.
+                        Металлический корпус и теплый свет создают уютную атмосферу
+                        в любом интерьере.
+                    </p>
+
+                <p class="product__label">Цвет: <span class="product__color-name">Зеленый</span></p>
+                <div class="product__colors" data-color-target=".product__color-name">
+                     <button class="color-swatch color-swatch--lg color-swatch--green color-swatch--active" 
+                     type="button" 
+                     data-color="Зеленый"
+                     aria-label="Зеленый">
+                     </button>
+                     <button class="color-swatch color-swatch--lg color-swatch--blue" 
+                     type="button" 
+                     data-color="Синий"
+                     aria-label="Синий">
+                     </button>
+                     <button class="color-swatch color-swatch--lg color-swatch--red" 
+                     type="button" 
+                     data-color="Красный"
+                     aria-label="Красный">
+                     </button>
+                </div>
+
+                    <p class="product__label">Количество</p>
+                    <div class="count">
+                        <div class="count__box">
+                            <button class="count__btn" type="button" data-action="minus">-</button>
+                            <span class="count__value">1</span>
+                            <button class="count__btn" type="button" data-action="plus">+</button>
+                        </div>
+                    </div>
+
+                    <div class="product__buttons">
+                        <button class="button button--cart" type="button">ДОБАВИТЬ В КОРЗИНУ</button>
+                        <button class="button button--favorite" type="button">В ИЗБРАННОЕ</button>
+                    </div>
+
+                    <div class="product-benefits">
+                        <div class="product-benefits__item">
+                            <img class="product-benefits__icon" src="images/shield.svg" alt=svg>
+                            <p class="product-benefits__text">Гарантия<br>24 месяца</p>
+                        </div>
+                        <div class="product-benefits__item">
+                            <img class="product-benefits__icon" src="images/truck.svg" alt="">
+                            <p class="product-benefits__text">Доставка по<br>всей стране</p>
+                        </div>
+                        <div class="product-benefits__item">
+                            <img class="product-benefits__icon" src="images/support.svg" alt="">
+                            <p class="product-benefits__text">Возврат 14<br>дней</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="product-tabs">
+        <div class="container">
+            <div class="product-tabs__nav">
+                <button class="product-tabs__tab product-tabs__tab--active" type="button">Характеристики</button>
+                <button class="product-tabs__tab" type="button">Описание</button>
+                <button class="product-tabs__tab" type="button">Преимущества</button>
+                <button class="product-tabs__tab" type="button">Доставка</button>
+                <button class="product-tabs__tab" type="button">Отзывы</button>
+            </div>
+            <div class="product-tabs__body">
+                <div class="specs">
+                    <div class="specs__row"><p class="specs__name">Тип</p><span class="specs__value">Настольная лампа</span></div>
+                    <div class="specs__row"><p class="specs__name">Материал</p><span class="specs__value">Металл</span></div>
+                    <div class="specs__row"><p class="specs__name">Цвет</p><span class="specs__value">Черный</span></div>
+                    <div class="specs__row"><p class="specs__name">Источник света</p><span class="specs__value">LED</span></div>
+                    <div class="specs__row"><p class="specs__name">Мощность</p><span class="specs__value">12 Вт</span></div>
+                    <div class="specs__row"><p class="specs__name">Цветовая температура</p><span class="specs__value">3000 K</span></div>
+                    <div class="specs__row"><p class="specs__name">Напряжение</p><span class="specs__value">220 В</span></div>
+                    <div class="specs__row"><p class="specs__name">Габариты</p><span class="specs__value">60см × 30см × 30см</span></div>
+                    <div class="specs__row"><p class="specs__name">Гарантия</p><span class="specs__value">24 месяца</span></div>
+                </div>
+                <div class="tabs-image">
+                    <img src="images/product-room-green.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="similar">
+        <div class="container">
+            <h2 class="similar__title">Похожие товары</h2>
+            <div class="similar__grid">
+                <article class="similar-card">
+                    <img class="similar-card__image" src="images/similar-lamp-1.png" alt="Настольная лампа Minimal">
+                    <div class="similar-card__content">
+                        <a href="card.html" class="similar-card__title">Настольная лампа Minimal</a>
+                        <a href="card.html" class="similar-card__link">Просмотреть характеристики</a>
+                        <div class="similar-card__bottom">
+                            <span class="similar-card__price">129 Br</span>
+                            <button class="similar-card__cart" type="button"><img src="images/cart.svg" alt="Корзина"></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="similar-card">
+                    <img class="similar-card__image" src="images/similar-lamp-2.png" alt="Настольная лампа Sadness">
+                    <div class="similar-card__content">
+                        <a href="card.html" class="similar-card__title">Настольная лампа Sadness</a>
+                        <a href="card.html" class="similar-card__link">Просмотреть характеристики</a>
+                        <div class="similar-card__bottom">
+                            <span class="similar-card__price">99 Br</span>
+                            <button class="similar-card__cart" type="button"><img src="images/cart.svg" alt="Корзина"></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="similar-card">
+                    <img class="similar-card__image" src="images/similar-lamp-3.png" alt="Настольная лампа Treunht">
+                    <div class="similar-card__content">
+                        <a href="card.html" class="similar-card__title">Настольная лампа Treunht</a>
+                        <a href="card.html" class="similar-card__link">Просмотреть характеристики</a>
+                        <div class="similar-card__bottom">
+                            <span class="similar-card__price">169 Br</span>
+                            <button class="similar-card__cart" type="button"><img src="images/cart.svg" alt="Корзина"></button>
+                        </div>
+                    </div>
+                </article>
+                <article class="similar-card">
+                    <img class="similar-card__image" src="images/similar-lamp-4.png" alt="Настольная лампа Lightness">
+                    <div class="similar-card__content">
+                        <a href="card.html" class="similar-card__title">Настольная лампа Lightness</a>
+                        <a href="card.html" class="similar-card__link">Просмотреть характеристики</a>
+                        <div class="similar-card__bottom">
+                            <span class="similar-card__price">129 Br</span>
+                            <button class="similar-card__cart" type="button"><img src="images/cart.svg" alt="Корзина"></button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+   <footer class="footer">
+        <div class="container footer__content">
+            <div class="footer__column">
+                <div class="contact">
+                <img src="images/logo-white.svg" alt="" class="contact__icon">
+                <nav class="footer-nav">
+                    <h3 class="footer__title--menu">Lamp Light</h3>
+                    <a class="footer-nav__link" href="index.html">Главная</a>
+                    <a class="footer-nav__link" href="catalog.html">Каталог</a>
+                    <a class="footer-nav__link" href="about.html">О компании</a>
+                    <a class="footer-nav__link" href="404.html">Акции</a>
+                    <a class="footer-nav__link" href="404.html">Контакты</a>
+                </nav>
+                </div>
+            </div>
+            <div class="footer__column">
+                <div class="contact">
+                    <img src="images/phone.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Горячая линия</h3>
+                        <a class="footer__link" href="tel:+375296572399">+375(29)657-23-99</a>
+                    </div>
+                </div>
+                <div class="contact">
+                    <img src="images/mail.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Email</h3>
+                        <a class="footer__link" href="mailto:tplight@gmail.com">tplight@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__column">
+                <div class="contact">
+                    <img src="images/clock.svg" alt="" class="contact__icon">
+                    <div>
+                        <h3 class="footer__title">Время работы</h3>
+                        <p class="footer__text">Пн-пт: 09:00-19:00</p>
+                        <p class="footer__text">Сб: 10:00-17:00</p>
+                        <p class="footer__text">Вс: выходной</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__title">Мы в соцсетях</h3>
+                <div class="social">
+                    <a href="#"><img class="social__icon" src="images/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img class="social__icon" src="images/tiktok.svg" alt="TikTok"></a>
+                    <a href="#"><img class="social__icon" src="images/telegram.svg" alt="Telegram"></a>
+                    <a href="#"><img class="social__icon" src="images/twitter.svg" alt="Twitter"></a>
+                    <a href="#"><img class="social__icon" src="images/vk.svg" alt="VK"></a>
+                </div>
+                <h3 class="footer__title footer__title--partners">Наши партнеры</h3>
+                <div class="partners">
+                    <a href="#"><img class="partners__logo" src="images/applepay.svg" alt="Apple Pay"></a>
+                    <a href="#"><img class="partners__logo" src="images/visa.svg" alt="Visa"></a>
+                    <a href="#"><img class="partners__logo" src="images/mir.svg" alt="Мир"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

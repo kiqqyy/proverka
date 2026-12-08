@@ -1,0 +1,26 @@
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 20px;
+    font-weight: 500;
+
+    &__link {
+        text-decoration: none;
+        color: @color-muted;
+
+        &:hover {
+            color: @color-text;
+        }
+    }
+
+    &__sep {
+        color: @color-muted;
+    }
+
+    &__current {
+        color: @color-text;
+        margin: 0;
+    }
+}

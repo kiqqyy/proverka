@@ -1,0 +1,710 @@
+@media (max-width: @bp-laptop) {
+    .container {
+        padding: 0 32px;
+    }
+
+    .header__inner {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .nav {
+        max-width: 640px;
+        gap: 12px;
+
+        &__link {
+            font-size: 16px;
+        }
+    }
+
+    .hero {
+        min-height: 640px;
+
+        &__inner {
+            min-height: 640px;
+        }
+
+        &__content {
+            width: 520px;
+            margin-top: 80px;
+        }
+
+        &__title {
+            font-size: 48px;
+            line-height: 1.2;
+        }
+
+        &__text {
+            margin-top: 32px;
+        }
+
+        &__buttons {
+            margin-top: 40px;
+        }
+    }
+
+    .advantages__text {
+        font-size: 16px;
+        line-height: 1.3;
+    }
+
+    .section-title,
+    .similar__title,
+    .history__title,
+    .request__title,
+    .consultation__title,
+    .about-banner__title {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .sale {
+        max-width: calc(100% - 64px);
+
+        &__content {
+            padding: 60px 32px 48px 48px;
+        }
+    }
+
+    .product-card {
+        max-width: 100%;
+    }
+
+    .gallery__main img {
+        height: 640px;
+    }
+
+    .product {
+        &__title {
+            font-size: 36px;
+        }
+
+        &__price {
+            font-size: 48px;
+        }
+
+        &__info {
+            width: 42%;
+        }
+    }
+
+    .product-tabs__tab {
+        font-size: 16px;
+        height: 56px;
+    }
+
+    .specs__row {
+        font-size: 16px;
+        min-height: 52px;
+    }
+
+    .similar__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-banner {
+        min-height: 560px;
+    }
+
+    .history {
+        padding: 64px 0;
+
+        &__wrapper {
+            gap: 40px;
+        }
+
+        &__image {
+            height: 380px;
+        }
+    }
+
+    .request {
+        padding: 64px 0;
+
+        &__form {
+            width: 58%;
+        }
+
+        &__benefits {
+            width: 38%;
+        }
+    }
+
+    .consultation {
+        min-height: 460px;
+    }
+
+    .footer {
+        padding: 56px 0;
+
+        &__content {
+            grid-template-columns: 1fr 1fr;
+            gap: 48px 32px;
+        }
+    }
+}
+
+@media (max-width: @bp-tablet) {
+    .container {
+        padding: 0 24px;
+    }
+
+    .burger {
+        display: block;
+        order: 3;
+    }
+
+    .header__inner {
+        flex-wrap: wrap;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .header__icons {
+        margin-left: auto;
+        order: 2;
+        gap: 16px;
+    }
+
+    .logo {
+        order: 1;
+
+        &__text {
+            font-size: 22px;
+        }
+
+        &__icon img {
+            height: 40px;
+        }
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        max-width: none;
+        background: @color-white;
+        padding: 16px 24px 24px;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        gap: 0;
+        z-index: 15;
+
+        &--open {
+            display: flex;
+        }
+
+        &__link {
+            font-size: 18px;
+            padding: 14px 0;
+            border-bottom: 1px solid @color-border;
+        }
+    }
+
+    .hero {
+        min-height: 520px;
+        background-position: 70% center;
+
+        &__inner {
+            min-height: 520px;
+        }
+
+        &__content {
+            width: 100%;
+            margin-top: 56px;
+        }
+
+        &__title {
+            font-size: 40px;
+            line-height: 1.2;
+        }
+
+        &__text {
+            font-size: 18px;
+            line-height: 1.5;
+            margin-top: 24px;
+        }
+
+        &__buttons {
+            margin-top: 32px;
+        }
+    }
+
+    .button--hero-dark,
+    .button--hero-light,
+    .button--sale {
+        height: 56px;
+        font-size: 16px;
+    }
+
+    .button--hero-dark,
+    .button--sale {
+        width: 240px;
+    }
+
+    .advantages {
+        padding: 36px 0;
+
+        &__list {
+            grid-template-columns: repeat(3, 1fr);
+            row-gap: 28px;
+        }
+    }
+
+    .categories__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .category-card__image {
+        height: 220px;
+    }
+
+    .sale {
+        max-width: calc(100% - 48px);
+        min-height: 360px;
+
+        &__content {
+            width: 100%;
+            padding: 48px 32px;
+        }
+
+        &__title {
+            font-size: 32px;
+        }
+
+        &__text {
+            margin-top: 24px;
+        }
+    }
+
+    .catalog {
+        padding: 24px 0 64px;
+
+        &__layout {
+            grid-template-columns: 1fr;
+        }
+
+        &__filters-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 44px;
+            margin-bottom: 16px;
+            border: 1px solid @color-border;
+            background: @color-beige-dark;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        &__grid {
+            row-gap: 36px;
+        }
+    }
+
+    .sidebar {
+        display: none;
+        margin-bottom: 24px;
+
+        &--open {
+            display: block;
+        }
+    }
+
+    .product {
+        flex-direction: column;
+
+        &__info {
+            width: 100%;
+        }
+    }
+
+    .gallery {
+        &__main img {
+            height: auto;
+            max-height: 560px;
+        }
+    }
+
+    .product-tabs__body {
+        flex-direction: column;
+    }
+
+    .specs,
+    .tabs-image {
+        width: 100%;
+    }
+
+    .tabs-image img {
+        height: 320px;
+    }
+
+    .about-banner {
+        min-height: 420px;
+
+        &__title {
+            font-size: 40px;
+            line-height: 1.2;
+        }
+    }
+
+    .history {
+        &__wrapper {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        &__content,
+        &__image {
+            width: 100%;
+        }
+
+        &__title {
+            margin-bottom: 28px;
+        }
+
+        &__text {
+            margin-bottom: 24px;
+        }
+
+        &__image {
+            height: 320px;
+        }
+    }
+
+    .request {
+        &__wrapper {
+            flex-direction: column;
+        }
+
+        &__form,
+        &__benefits {
+            width: 100%;
+        }
+    }
+
+    .consultation {
+        min-height: 400px;
+
+        &__text {
+            margin-bottom: 40px;
+        }
+    }
+
+    .button--consult {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: @bp-phone) {
+    .header {
+        display: flex;
+        align-items: center;
+        height: 50px;
+    }
+    .container {
+        padding: 0 16px;
+    }
+
+    .header__icons {
+        gap: 10px;
+    }
+
+    .header__icon {
+        width: 28px;
+        height: 28px;
+
+        img {
+            height: 24px;
+        }
+    }
+
+    .logo__text {
+        font-size: 18px;
+    }
+
+    .logo__icon img {
+        height: 32px;
+    }
+
+    .hero {
+        min-height: 460px;
+        background-position: 80% center;
+
+        &__inner {
+            min-height: 460px;
+        }
+
+        &__content {
+            margin-top: 40px;
+        }
+
+        &__title {
+            font-size: 32px;
+            line-height: 1.2;
+        }
+
+        &__text {
+            font-size: 16px;
+            line-height: 1.45;
+            margin-top: 16px;
+        }
+
+        &__buttons {
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 24px;
+        }
+    }
+
+    .button--hero-dark,
+    .button--hero-light,
+    .button--sale,
+    .button--load,
+    .button--cart,
+    .button--favorite,
+    .button--submit {
+        width: 100%;
+    }
+
+    .advantages {
+        padding: 28px 0;
+
+        &__list {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px 12px;
+        }
+
+        &__icon {
+            width: 40px;
+            height: 40px;
+            margin-bottom: 12px;
+        }
+
+        &__text {
+            font-size: 14px;
+            line-height: 1.3;
+        }
+    }
+
+    .section-title,
+    .similar__title,
+    .history__title,
+    .request__title,
+    .consultation__title,
+    .catalog__title {
+        font-size: 28px;
+        margin-bottom: 24px;
+    }
+
+    .categories {
+        padding-bottom: 32px;
+    }
+
+    .category-card__image {
+        height: 200px;
+    }
+
+    .category-card__title {
+        height: 56px;
+        font-size: 16px;
+    }
+
+    .sale {
+        max-width: calc(100% - 32px);
+        min-height: auto;
+
+        &__content {
+            padding: 32px 20px;
+        }
+
+        &__title {
+            font-size: 26px;
+        }
+
+        &__text {
+            font-size: 16px;
+            margin-top: 16px;
+        }
+    }
+
+    .button--sale {
+        margin-top: 28px;
+        height: 52px;
+    }
+
+    .breadcrumbs {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .catalog__top {
+        height: auto;
+    }
+
+    .sort {
+        font-size: 12px;
+        padding: 0 10px;
+    }
+
+    .view {
+        display: none;
+    }
+
+    .gallery {
+        flex-direction: column-reverse;
+
+        &__thumbs {
+            flex-direction: row;
+            overflow-x: auto;
+        }
+
+        &__thumb {
+            width: 64px;
+            height: 80px;
+        }
+
+        &__main img {
+            max-height: 900px;
+        }
+    }
+
+    .product__title {
+        font-size: 28px;
+    }
+
+    .product__price {
+        font-size: 36px;
+        margin-bottom: 16px;
+    }
+
+    .product__text,
+    .product__hit,
+    .product__label {
+        font-size: 16px;
+    }
+
+    .product-tabs__tab {
+        font-size: 13px;
+        min-width: 110px;
+        height: 48px;
+    }
+
+    .specs__row {
+        grid-template-columns: 1fr;
+        gap: 4px;
+        padding: 12px 16px;
+        min-height: 0;
+        font-size: 14px;
+    }
+
+    .similar__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-banner {
+        min-height: 360px;
+
+        &__content {
+            gap: 20px;
+            padding: 48px 0;
+        }
+
+        &__title {
+            font-size: 32px;
+            line-height: 1.2;
+        }
+
+        &__text {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+    }
+
+    .history {
+        padding: 40px 0;
+
+        &__image {
+            height: 220px;
+        }
+
+        &__text {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+    }
+
+    .request {
+        padding: 40px 0;
+
+        &__row {
+            flex-direction: column;
+            gap: 0;
+        }
+
+        &__text,
+        &__benefit-text {
+            font-size: 16px;
+        }
+
+        &__benefits {
+            padding: 24px;
+        }
+    }
+
+    .field__label {
+        font-size: 16px;
+    }
+
+    .field__input,
+    .field__textarea {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .field__input {
+        height: 52px;
+    }
+
+    .consultation {
+        min-height: 340px;
+
+        &__title {
+            font-size: 28px;
+        }
+
+        &__text {
+            font-size: 16px;
+            margin-bottom: 28px;
+        }
+    }
+
+    .footer {
+        padding: 40px 0;
+
+        &__content {
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        &__title--partners {
+            margin-top: 28px;
+        }
+    }
+
+    .contact {
+        margin-bottom: 20px;
+    }
+
+    .product-card:last-child {
+        display: none;
+    }
+    .category-card__image-wrapper::after {
+    font-size: 15px;
+}
+}
