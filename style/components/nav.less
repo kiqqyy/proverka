@@ -1,9 +1,19 @@
 .nav {
     display: flex;
-    justify-content: space-around;
     flex: 1;
     max-width: 720px;
     gap: 20px;
+
+    &__list {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        gap: 70px;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    }
 
     &__link {
         font-size: 20px;
